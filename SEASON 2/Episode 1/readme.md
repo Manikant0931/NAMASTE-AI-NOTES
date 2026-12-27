@@ -1,6 +1,6 @@
 <div align="center">
 
-# Namaste AI Notes — Season 3, Episode 1: AI-Powered Software Development (SDLC, Tools & AI Coding)
+# Namaste AI Notes — Season 2, Episode 1: AI-Powered Software Development (SDLC, Tools & AI Coding)
 
 **By Manikant Mishra** · 27 Dec, 2026 · 8 min read
 
