@@ -8,29 +8,37 @@ This repository contains episode-based learning notes, progressing from how AI w
 
 ```mermaid
 flowchart TD
-    A[AI fundamentals] --> B[LLMs: tokens, embeddings, transformers]
-    B --> C[Training, alignment, and reasoning]
-    C --> D[AI in software development]
-    D --> E[Product idea and PRD]
-    E --> F[System, database, and API design]
-    F --> G[UI/UX and project scaffold]
+    A[AI fundamentals] --> B[AI history and modern AI types]
+    B --> C[LLMs, search, hallucinations, and RAG]
+    C --> D[Tokens and context windows]
+    D --> E[Embeddings and semantic meaning]
+    E --> F[Neural networks, transformers, and attention]
+    F --> G[Training, parameters, and optimization]
+    G --> H[Pre-training, alignment, and AI assistants]
+    H --> I[Reasoning, verification, and limitations]
+    I --> J[AI in software development]
+    J --> K[Product idea and PRD]
+    K --> L[System, database, and API design]
+    L --> M[UI/UX and project scaffold]
 ```
 
 ## Episodes
 
-### Season 1 — AI and LLM Foundations
+### Season 1 — Inside the Minds of AI
 
-| Episode | Topic |
+**Focus:** AI fundamentals, LLMs, tokens, embeddings
+
+| Episode | Learning Topic |
 | --- | --- |
-| 1 | Series introduction and learning roadmap |
-| 2 | AI history and the evolution to generative and agentic AI |
-| 3 | Search, LLMs, hallucinations, tools, and RAG |
-| 4 | Tokenization, token IDs, and context windows |
-| 5 | Embeddings and semantic similarity |
-| 6 | Neural networks, transformers, and attention |
-| 7 | Model training, parameters, and optimization |
-| 8 | From pre-training to AI assistants and human feedback |
-| 9 | Reasoning models and their limitations |
+| 1 | Introduction to the Namaste AI series and learning roadmap |
+| 2 | AI evolution: artificial intelligence, machine learning, generative AI, and agentic AI |
+| 3 | How LLMs work: search, hallucinations, tools, and retrieval-augmented generation |
+| 4 | Tokenization: tokens, token IDs, and context windows |
+| 5 | Embeddings: meaning, vectors, and semantic similarity |
+| 6 | Neural networks, transformers, attention, and next-token prediction |
+| 7 | Model training: parameters, optimization, and prediction |
+| 8 | From pre-training to post-training, human feedback, and AI assistants |
+| 9 | Reasoning models, reward models, verification, and limitations |
 
 ### Season 2 — AI-Assisted Software Development
 
